@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test_1",
+    "input": "I was charged twice for my subscription this month.",
+    "expected_category": "billing"
+  },
+  {
+    "id": "test_2",
+    "input": "The export button is throwing a 500 server error.",
+    "expected_category": "bug"
+  },
+  {
+    "id": "test_3",
+    "input": "Can you please add a dark mode option to the app?",
+    "expected_category": "feature"
+  },
+  {
+    "id": "test_4",
+    "input": "Hello, how are you doing today?",
+    "expected_category": "other"
+  }
+]

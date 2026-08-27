@@ -1,0 +1,10 @@
+{"timestamp": "2026-08-27T04:33:04.626010", "latency_ms": 3466.51, "prompt_tokens": 474, "completion_tokens": 82, "estimated_cost_usd": 0.0, "status": "validation_error"}
+{"timestamp": "2026-08-27T04:33:06.239125", "latency_ms": 1609.49, "prompt_tokens": 285, "completion_tokens": 44, "estimated_cost_usd": 0.0, "status": "success"}
+{"timestamp": "2026-08-27T04:35:21.206291", "latency_ms": 3689.42, "prompt_tokens": 412, "completion_tokens": 40, "estimated_cost_usd": 0.0, "status": "success"}
+{"timestamp": "2026-08-27T04:38:15.078672", "latency_ms": 7721.73, "prompt_tokens": 281, "completion_tokens": 79, "estimated_cost_usd": 0.0, "status": "success"}
+{"timestamp": "2026-08-27T04:38:33.894729", "latency_ms": 18798.48, "prompt_tokens": 284, "completion_tokens": 592, "estimated_cost_usd": 0.0, "status": "success"}
+{"timestamp": "2026-08-27T04:38:36.805051", "latency_ms": 2889.27, "prompt_tokens": 479, "completion_tokens": 207, "estimated_cost_usd": 0.0, "status": "validation_error"}
+{"timestamp": "2026-08-27T04:39:30.764510", "latency_ms": 53957.69, "prompt_tokens": 267, "completion_tokens": 732, "estimated_cost_usd": 0.0, "status": "success"}
+{"timestamp": "2026-08-27T04:39:33.411892", "latency_ms": 2624.79, "prompt_tokens": 475, "completion_tokens": 116, "estimated_cost_usd": 0.0, "status": "validation_error"}
+{"timestamp": "2026-08-27T04:39:36.055551", "latency_ms": 2639.42, "prompt_tokens": 475, "completion_tokens": 68, "estimated_cost_usd": 0.0, "status": "validation_error"}
+{"timestamp": "2026-08-27T04:39:38.533340", "latency_ms": 2475.93, "prompt_tokens": 279, "completion_tokens": 133, "estimated_cost_usd": 0.0, "status": "success"}
